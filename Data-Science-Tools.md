@@ -1,4 +1,9 @@
-### 1. Scipy Understanding
+## 1. Numpy
+
+* [Numpy beginner tutorial in towardsdatascience](https://towardsdatascience.com/lets-talk-about-numpy-for-datascience-beginners-b8088722309f)
+
+
+## 2. Scipy
 
 Some important links to follow 
 
